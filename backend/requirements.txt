@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+python-multipart
+librosa
+numpy
+moviepy
+opencv-python
+deepface
+ultralytics
+gtts
+pydub
+imageio-ffmpeg

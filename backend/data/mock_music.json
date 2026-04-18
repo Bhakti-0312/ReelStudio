@@ -1,0 +1,34 @@
+[
+  {
+    "id": "track_01",
+    "title": "Sunny Beach Vibes",
+    "artist": "DJ Flow",
+    "bpm": 120,
+    "mood_tags": ["Happy", "Beach", "Upbeat"],
+    "preview_url": "/mock_audio/128-Hawayein (Film Version) - Jab Harry Met Sejal 128 Kbps.mp3"
+  },
+  {
+    "id": "track_02",
+    "title": "Birthday Celebration",
+    "artist": "Party Mix",
+    "bpm": 128,
+    "mood_tags": ["Happy", "Cake", "Party"],
+    "preview_url": "/mock_audio/birthday_128.mp3"
+  },
+  {
+    "id": "track_03",
+    "title": "Quiet Neutral Tone",
+    "artist": "Zen Master",
+    "bpm": 90,
+    "mood_tags": ["Neutral", "Calm", "Nature"],
+    "preview_url": "/mock_audio/128-Mast Magan - 2 States 128 Kbps.mp3"
+  },
+  {
+    "id": "track_04",
+    "title": "Focus and Grind",
+    "artist": "Deep Work",
+    "bpm": 105,
+    "mood_tags": ["Neutral", "Office", "Workspace"],
+    "preview_url": "/mock_audio/focus_105.mp3"
+  }
+]
